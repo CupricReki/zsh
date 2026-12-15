@@ -45,3 +45,6 @@ env/
 .worktrees/
 
 .pytest_cache/
+# Validation evidence is local, never tracked (zed workflow-toml-repo-bootstrap.md FR-21)
+.test-evidence-*.json
+.test-evidence.json

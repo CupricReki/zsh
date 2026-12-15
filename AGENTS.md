@@ -14,3 +14,9 @@ Read it before changing workflow behavior; do not restate its facts here.
 - Go and Cargo use XDG-style paths: `~/.local/share/go` and `~/.local/share/cargo/bin` (see migrations and zshenv).
 - For zsh config migrations: signal failure with `return 1` so run-migrations retries; wrap the body in a function so `local` variables are scoped (sourced files ignore `local` at top level).
 - When configuring login shell for users (e.g. FreeIPA or new hosts), use `/bin/bash` until zsh is installed; setting shell to zsh when zsh is not installed causes login to fail.
+
+## Validation Evidence
+
+Validation evidence (`.test-evidence-<slug>.json`) stays local and untracked;
+the durable record is the plan's `## Plan Completed` block
+(zed `docs/specs/workflow-toml-repo-bootstrap.md` `FR-21`).
